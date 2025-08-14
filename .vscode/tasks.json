@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run MCP: json-path-mcp-server (stdio)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m",
+        "json_path_mcp_server.cli",
+        "stdio"
+      ],
+      "options": {
+        "env": {}
+      },
+      "problemMatcher": [],
+      "group": "build"
+    }
+  ]
+}
